@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="300" viewBox="0 0 610 300">
+<rect x="10" y="8" width="590" height="284" rx="8" fill="#242424"/>
+<text x="40" y="60" fill="#D4D4D8" font-family="Segoe UI, sans-serif" font-size="20" font-weight="bold">Battery health</text>
+<defs><clipPath id="meter"><rect x="40" y="102" width="530" height="12" rx="6"/></clipPath></defs>
+<g clip-path="url(#meter)">
+<rect x="40" y="102" width="530" height="12" fill="#404040"/>
+<rect x="40" y="102" width="530.000" height="12" fill="#CBD5E1"/>
+<rect x="40" y="102" width="530.000" height="12" fill="#34D399"/>
+<rect x="40" y="102" width="398.959" height="12" fill="#059669"/>
+</g>
+<text x="570" y="60" text-anchor="end" fill="#34D399" font-family="Segoe UI, sans-serif" font-size="14">Capacity: Good</text>
+<circle cx="104" cy="153" r="7" fill="#059669"/>
+<text x="122" y="158" fill="#D4D4D8" font-family="Segoe UI, sans-serif" font-size="14">Current charge: 30.08 Wh</text>
+<circle cx="104" cy="188" r="7" fill="#34D399"/>
+<text x="122" y="193" fill="#D4D4D8" font-family="Segoe UI, sans-serif" font-size="14">Full charge capacity: 39.96 Wh</text>
+<circle cx="104" cy="223" r="7" fill="#CBD5E1"/>
+<text x="122" y="228" fill="#D4D4D8" font-family="Segoe UI, sans-serif" font-size="14">Original design capacity: 39.96 Wh</text>
+<text x="40" y="275" fill="#D4D4D8" font-family="Segoe UI, sans-serif" font-size="13">Charge: 75.3% · Health: 100.0%</text></svg>
